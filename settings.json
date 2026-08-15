@@ -6,8 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "doughnut.aternos.me
-",
+    "ip": "doughnut.aternos.me",
     "port": 44724,
     "version": "1.20.1",
     "try-creative": false
